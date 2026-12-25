@@ -1,0 +1,5 @@
+interface:
+  display_name: "Layered Explainer"
+  short_description: "Explain complex concepts via Metaphor -> Pseudocode -> Real Code"
+policy:
+  allow_implicit_invocation: true
